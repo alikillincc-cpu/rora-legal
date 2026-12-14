@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rora · Gizlilik Politikası &amp; Tıbbi Bilgilendirme</title>
+  <style>
+    :root {
+      --bg: #FAF6F2;
+      --surface: #FFFDFB;
+      --recessed: #F4ECE5;
+      --border: #EAE0DA;
+      --text: #2D2627;
+      --muted: #6E6264;
+      --accent: #B8566A;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 56px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+    .eyebrow {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.9px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+    h1 {
+      font-size: 26px;
+      line-height: 1.25;
+      margin: 0 0 8px;
+    }
+    h2 {
+      font-size: 18px;
+      margin: 0 0 8px;
+    }
+    p, li {
+      font-size: 14.5px;
+      color: var(--muted);
+      margin: 0 0 10px;
+    }
+    ul {
+      margin: 6px 0 10px 18px;
+      padding: 0;
+    }
+    strong { color: var(--text); }
+    .meta {
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .notice {
+      background: var(--recessed);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 13.5px;
+      color: var(--text);
+      margin-top: 8px;
+    }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="card">
+      <div class="eyebrow">RORA · DÖNGÜ &amp; REGL REHBERİ</div>
+      <h1>Gizlilik Politikası ve Tıbbi Bilgilendirme</h1>
+      <p class="meta">
+        Paket Kimliği: <strong>com.roradongu.app</strong> · Son Güncelleme: 10 Aralık 2026 · Yaş Sınırı: 13+
+      </p>
+      <p>
+        Rora (“Uygulama”), kişisel adet döngüsü takibi, semptom günlüğü, yumurtlama/gebelik farkındalığı ve kanıta dayalı öz-bakım rehberliği sunar. Sağlığınızla ilgili verilerin son derece hassas olduğunun bilincindeyiz ve gizliliğinizi mimari düzeyde koruruz.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>1. %100 Cihaz İçi Saklama (Sunucuya Veri Gönderilmez)</h2>
+      <ul>
+        <li><strong>Hesap Zorunluluğu Yoktur:</strong> Uygulamayı kullanmak için e-posta, telefon numarası, ad-soyad veya üyelik hesabı oluşturmanız gerekmez.</li>
+        <li><strong>Yerel Veritabanı &amp; SQLCipher Şifrelemesi:</strong> Girdiğiniz döngü tarihleri, kanama yoğunluğu, ağrı puanları, semptomlar, özel etiketler, ilaç/takviye işaretlemeleri, su/bitki çayı kayıtları, BBT/LH verileri ve gebelik takibi bilgileri yalnızca kendi cihazınızdaki yerel SQLite veritabanında saklanır. Mağaza derlemelerinde veritabanı, cihaz donanım kasasında (<strong>Android Keystore</strong> / <strong>iOS Keychain</strong>) tutulan 256-bit rastgele anahtar ile <strong>SQLCipher</strong> tarafından şifrelenir.</li>
+        <li><strong>Ekran Görüntüsü &amp; Arka Plan Gizliliği:</strong> Ayarlar üzerinden yönetilebilen koruma (Android <code>FLAG_SECURE</code>) sayesinde hassas sağlık ekranlarında ekran görüntüsü alınması, ekran kaydı yapılması ve son uygulamalar önizlemesinde verilerin görünmesi engellenir.</li>
+        <li><strong>13+ Yaş Sınırı:</strong> Rora 13 yaş ve üzeri kullanıcılar için tasarlanmıştır; 13 yaş altı çocuklardan bilerek kişisel veri toplamaz.</li>
+        <li><strong>Bulut Yedekleme Devre Dışı:</strong> Android cihazlarda otomatik bulut yedeklemesi (<code>android:allowBackup="false"</code>) güvenlik amacıyla kapatılmıştır; sağlık verileriniz uzaktaki bir sunucuya kopyalanmaz.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>2. Donanım Korumalı PIN &amp; Biyometrik Kilit</h2>
+      <p>
+        İsteğe bağlı olarak aktifleştirebileceğiniz 4 haneli PIN kodu ve parmak izi / yüz tanıma kilidi, işletim sisteminin donanım destekli güvenli alanında (<strong>Android Keystore</strong> / <strong>iOS Keychain</strong>) korunur. Uygulama bu biyometrik verilere doğrudan erişmez; yalnızca sistem doğrulama sonucunu alır.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>3. Reklamlar ve Üçüncü Taraf Hizmetler</h2>
+      <p>
+        Uygulamanın ücretsiz sürümünde, alt kısımda sağlık ve döngü verilerinizle <strong>hiçbir şekilde ilişkilendirilmeyen</strong> standart şerit reklamlar (<strong>Google AdMob</strong> — <code>requestNonPersonalizedAdsOnly: true</code>) gösterilebilir.
+      </p>
+      <ul>
+        <li>Döngü tarihleriniz, semptomlarınız, ağrı kayıtlarınız veya hamilelik bilgileriniz hiçbir reklam ağıyla, veri aracısıyla veya pazarlama platformuyla <strong>paylaşılmaz</strong>.</li>
+        <li>Çevrimdışı kullanımda reklam alanı gösterilmez.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>4. Veri Kontrolü, Dışa Aktarma &amp; Kalıcı Silme (KVKK / GDPR)</h2>
+      <ul>
+        <li><strong>Şifreli Yerel Yedekleme:</strong> Dilerseniz tüm kayıtlarınızı belirlediğiniz bir parolayla AES-256 şifreli yedek dosyası olarak dışa aktarabilir ve geri yükleyebilirsiniz. Parola hiçbir yerde saklanmaz; unutulursa yedek açılamaz.</li>
+        <li><strong>PDF Doktor Raporu:</strong> İsteğinizle cihazınızda oluşturulan PDF özet dosyası yalnızca sizin seçtiğiniz paylaşım/yazdırma kanalıyla aktarılır.</li>
+        <li><strong>Tek Dokunuşla Kalıcı Silme:</strong> Uygulama içinden <em>Ayarlar → Tüm Verileri Kalıcı Olarak Sil</em> adımını kullanarak cihazdaki tüm kayıtlarınızı ve öğrenilmiş öneri hafızasını geri döndürülemez şekilde silebilirsiniz.</li>
+        <li><strong>Saklama ve İmha Süresi:</strong> Tüm kayıtlarınız yalnızca cihazınızda tutulur; sunucuda saklama süresi yoktur. Verileriniz, siz uygulama içinden kalıcı olarak silene veya uygulamayı cihazınızdan kaldırana kadar cihazınızda saklanır.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>5. Tıbbi Sorumluluk Reddi &amp; Doğum Kontrolü Uyarısı</h2>
+      <div class="notice">
+        Rora yalnızca kişisel bilgilendirme ve öz-takip amaçlıdır; tıbbi tanı, tedavi veya profesyonel hekim muayenesi yerine geçmez. Döngü, yumurtlama ve doğurganlık penceresi tahminleri geçmiş ortalamalara dayanır ve <strong>kesinlikle doğum kontrol yöntemi (kontrasepsiyon) olarak kullanılmamalıdır</strong>. Şiddetli ağrı, aşırı kanama veya adet düzensizliğinde mutlaka bir sağlık uzmanına başvurun.
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>6. KVKK m. 10 &amp; m. 11 Hakları ve İletişim</h2>
+      <p>
+        6698 sayılı KVKK kapsamında işlenen verileriniz cihazınızda tutulduğundan uygulama içindeki dışa aktarma ve silme araçlarıyla tam kontrole sahipsiniz. Gizlilik, KVKK başvuruları veya uygulama hakkında sorularınız için bizimle iletişime geçebilirsiniz (6698 sayılı Kanun m. 13 uyarınca başvurular en geç 30 gün içinde yanıtlanır):<br />
+        E-posta: <a href="mailto:alikilincai@gmail.com">alikilincai@gmail.com</a>
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="eyebrow">ENGLISH SUMMARY (FOR APP REVIEWERS)</div>
+      <h2>Privacy &amp; Medical Summary</h2>
+      <p>
+        <strong>Rora (com.roradongu.app)</strong> is an offline-first menstrual cycle and wellness diary designed for users aged 13+. All user-entered cycle dates, pain scores, symptoms, custom tags, medication logs, hydration logs, fertility inputs (BBT/LH), and pregnancy tracking records are stored 100% locally on the user’s device (SQLCipher 256-bit encrypted SQLite in release builds with keys stored in Android Keystore / iOS Keychain, screen-capture privacy protection via <code>FLAG_SECURE</code>, and <code>android:allowBackup="false"</code>) with no account required and no health data transmitted to external servers.
+      </p>
+      <p>
+        When banner advertising (Google AdMob) is enabled, it operates strictly with non-personalized ad requests (<code>requestNonPersonalizedAdsOnly: true</code>), and no reproductive, health, or symptom data is ever shared with advertising or analytics third parties. Users can export their data as local JSON or permanently delete all local records in-app via <em>Settings → Tüm Verileri Kalıcı Olarak Sil</em>. Cycle predictions are for informational wellness tracking only and must not be used for medical diagnosis or contraception.
+      </p>
+    </div>
+  </main>
+</body>
+</html>
