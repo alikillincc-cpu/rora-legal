@@ -83,7 +83,7 @@
       <div class="eyebrow">RORA · DÖNGÜ &amp; REGL REHBERİ</div>
       <h1>Gizlilik Politikası ve Tıbbi Bilgilendirme</h1>
       <p class="meta">
-        Paket Kimliği: <strong>com.roradongu.app</strong> · Son Güncelleme: 10 Aralık 2026 · Yaş Sınırı: 13+
+        Paket Kimliği: <strong>com.roradongu.app</strong> · Son Güncelleme: 18 Aralık 2026 · Yaş Sınırı: 13+
       </p>
       <p>
         Rora (“Uygulama”), kişisel adet döngüsü takibi, semptom günlüğü, yumurtlama/gebelik farkındalığı ve kanıta dayalı öz-bakım rehberliği sunar. Sağlığınızla ilgili verilerin son derece hassas olduğunun bilincindeyiz ve gizliliğinizi mimari düzeyde koruruz.
@@ -94,7 +94,8 @@
       <h2>1. %100 Cihaz İçi Saklama (Sunucuya Veri Gönderilmez)</h2>
       <ul>
         <li><strong>Hesap Zorunluluğu Yoktur:</strong> Uygulamayı kullanmak için e-posta, telefon numarası, ad-soyad veya üyelik hesabı oluşturmanız gerekmez.</li>
-        <li><strong>Yerel Veritabanı &amp; SQLCipher Şifrelemesi:</strong> Girdiğiniz döngü tarihleri, kanama yoğunluğu, ağrı puanları, semptomlar, özel etiketler, ilaç/takviye işaretlemeleri, su/bitki çayı kayıtları, BBT/LH verileri ve gebelik takibi bilgileri yalnızca kendi cihazınızdaki yerel SQLite veritabanında saklanır. Mağaza derlemelerinde veritabanı, cihaz donanım kasasında (<strong>Android Keystore</strong> / <strong>iOS Keychain</strong>) tutulan 256-bit rastgele anahtar ile <strong>SQLCipher</strong> tarafından şifrelenir.</li>
+        <li><strong>Yerel Veritabanı &amp; SQLCipher Şifrelemesi:</strong> Girdiğiniz döngü tarihleri, kanama yoğunluğu, ağrı puanları, semptomlar, özel etiketler, ilaç/takviye işaretlemeleri, su/bitki çayı kayıtları, egzersiz kayıtları, BBT/LH verileri, gebelik ve lohusalık takibi bilgileri (kilo, randevu, kasılma, doğum planı, bebek günlüğü dahil) yalnızca kendi cihazınızdaki yerel SQLite veritabanında saklanır. Mağaza derlemelerinde veritabanı, cihaz donanım kasasında (<strong>Android Keystore</strong> / <strong>iOS Keychain</strong>) tutulan 256-bit rastgele anahtar ile <strong>SQLCipher</strong> tarafından şifrelenir.</li>
+        <li><strong>Anı Fotoğrafları:</strong> Gebelik günlüğüne eklediğiniz fotoğraflar uygulamanın cihazınızdaki özel klasöründe saklanır. Veritabanı şifrelemesinin dışındadır; diğer uygulamalar erişemez, sunucuya gönderilmez ve yedek dosyasına eklenmez. Uygulamayı kaldırdığınızda veya tüm verileri sildiğinizde silinir.</li>
         <li><strong>Ekran Görüntüsü &amp; Arka Plan Gizliliği:</strong> Ayarlar üzerinden yönetilebilen koruma (Android <code>FLAG_SECURE</code>) sayesinde hassas sağlık ekranlarında ekran görüntüsü alınması, ekran kaydı yapılması ve son uygulamalar önizlemesinde verilerin görünmesi engellenir.</li>
         <li><strong>13+ Yaş Sınırı:</strong> Rora 13 yaş ve üzeri kullanıcılar için tasarlanmıştır; 13 yaş altı çocuklardan bilerek kişisel veri toplamaz.</li>
         <li><strong>Bulut Yedekleme Devre Dışı:</strong> Android cihazlarda otomatik bulut yedeklemesi (<code>android:allowBackup="false"</code>) güvenlik amacıyla kapatılmıştır; sağlık verileriniz uzaktaki bir sunucuya kopyalanmaz.</li>
@@ -148,7 +149,7 @@
       <div class="eyebrow">ENGLISH SUMMARY (FOR APP REVIEWERS)</div>
       <h2>Privacy &amp; Medical Summary</h2>
       <p>
-        <strong>Rora (com.roradongu.app)</strong> is an offline-first menstrual cycle and wellness diary designed for users aged 13+. All user-entered cycle dates, pain scores, symptoms, custom tags, medication logs, hydration logs, fertility inputs (BBT/LH), and pregnancy tracking records are stored 100% locally on the user’s device (SQLCipher 256-bit encrypted SQLite in release builds with keys stored in Android Keystore / iOS Keychain, screen-capture privacy protection via <code>FLAG_SECURE</code>, and <code>android:allowBackup="false"</code>) with no account required and no health data transmitted to external servers.
+        <strong>Rora (com.roradongu.app)</strong> is an offline-first menstrual cycle and wellness diary designed for users aged 13+. All user-entered cycle dates, pain scores, symptoms, custom tags, medication logs, hydration logs, exercise logs, fertility inputs (BBT/LH), and pregnancy and postpartum records (including weight, appointments, contractions, birth plan and baby log) are stored 100% locally on the user’s device (SQLCipher 256-bit encrypted SQLite in release builds with keys stored in Android Keystore / iOS Keychain, screen-capture privacy protection via <code>FLAG_SECURE</code>, and <code>android:allowBackup="false"</code>) with no account required and no health data transmitted to external servers. Memory photos added to the pregnancy diary stay in the app’s private folder on the device, outside the database encryption; other apps cannot access them and they are never uploaded or included in backup files.
       </p>
       <p>
         When banner advertising (Google AdMob) is enabled, it operates strictly with non-personalized ad requests (<code>requestNonPersonalizedAdsOnly: true</code>), and no reproductive, health, or symptom data is ever shared with advertising or analytics third parties. Users can export their data as local JSON or permanently delete all local records in-app via <em>Settings → Tüm Verileri Kalıcı Olarak Sil</em>. Cycle predictions are for informational wellness tracking only and must not be used for medical diagnosis or contraception.
